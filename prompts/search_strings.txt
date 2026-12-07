@@ -1,0 +1,22 @@
+Web of Science Core Collection (topic field TS: title, abstract, author keywords and Keywords Plus) and Scopus (TITLE-ABS-KEY) were searched without a timespan restriction, limited to articles and reviews in English. Web of Science string (run June 2, 2026):
+TS = ( ( biochar*  OR  "bio-char" )
+       AND
+       ( soil  OR  soils  OR  "soil amendment"  OR  cropland
+         OR  farmland  OR  "arable land"  OR  rhizosphere
+         OR  "agricultural soil*"  OR  edaphic ) )
+NOT
+TS = ( "water treatment"  OR  wastewater  OR  "dye adsorption"
+       OR  supercapacitor*  OR  "fuel cell"  OR  electrode*
+       OR  "marine sediment*" )
+
+Scopus advanced search string, as run:
+( TITLE-ABS-KEY ( biochar*  OR  "bio-char" )
+  AND  TITLE-ABS-KEY ( soil  OR  soils  OR  "soil amendment"  OR  cropland
+       OR  farmland  OR  "arable land"  OR  rhizosphere
+       OR  "agricultural soil*"  OR  edaphic ) )
+AND NOT  TITLE-ABS-KEY ( "water treatment"  OR  wastewater  OR  "dye adsorption"
+       OR  supercapacitor*  OR  "fuel cell"  OR  electrode*  OR  "marine sediment*" )
+AND ( LIMIT-TO ( DOCTYPE , "ar" )  OR  LIMIT-TO ( DOCTYPE , "re" ) )
+AND ( LIMIT-TO ( LANGUAGE , "English" ) )
+
+Web of Science returned 21,201 records (full-record plain-text export in batches of 500) and Scopus 18,234 (CSV export), 39,435 records in total (Fig. S1). The exclusion terms target applications outside soil; records that mention soil only incidentally were assessed during the LLM screening (Text S4).

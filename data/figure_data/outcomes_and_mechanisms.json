@@ -1,0 +1,3853 @@
+{
+ "direction": [
+  {
+   "outcome": "Soil organic carbon",
+   "n": 4700,
+   "positive": 92.46808510638297,
+   "negative": 3.9361702127659575,
+   "null": 1.0851063829787233,
+   "mixed": 2.5106382978723403,
+   "beneficial": 92.46808510638297
+  },
+  {
+   "outcome": "Water-holding capacity",
+   "n": 2377,
+   "positive": 91.16533445519562,
+   "negative": 2.566259991586033,
+   "null": 2.3559108119478336,
+   "mixed": 3.912494741270509,
+   "beneficial": 91.16533445519562
+  },
+  {
+   "outcome": "Physical structure",
+   "n": 3220,
+   "positive": 89.06832298136646,
+   "negative": 3.0745341614906834,
+   "null": 2.2049689440993787,
+   "mixed": 5.6521739130434785,
+   "beneficial": 89.06832298136646
+  },
+  {
+   "outcome": "Nutrient availability",
+   "n": 7760,
+   "positive": 85.27061855670104,
+   "negative": 3.698453608247423,
+   "null": 1.3917525773195876,
+   "mixed": 9.639175257731958,
+   "beneficial": 85.27061855670104
+  },
+  {
+   "outcome": "Soil pH",
+   "n": 3803,
+   "positive": 80.77833289508283,
+   "negative": 10.097291611885353,
+   "null": 4.391270049960557,
+   "mixed": 4.73310544307126,
+   "beneficial": 80.77833289508283
+  },
+  {
+   "outcome": "Microbial community",
+   "n": 5588,
+   "positive": 80.24337866857552,
+   "negative": 5.4223335719398715,
+   "null": 2.3622047244094486,
+   "mixed": 11.972083035075162,
+   "beneficial": 80.24337866857552
+  },
+  {
+   "outcome": "Crop yield",
+   "n": 7049,
+   "positive": 83.21747765640517,
+   "negative": 2.8089090651156194,
+   "null": 4.965243296921549,
+   "mixed": 9.008369981557667,
+   "beneficial": 83.21747765640517
+  },
+  {
+   "outcome": "GHG emissions",
+   "n": 2384,
+   "positive": 9.64765100671141,
+   "negative": 68.95973154362416,
+   "null": 3.313758389261745,
+   "mixed": 18.078859060402685,
+   "beneficial": 68.95973154362416
+  },
+  {
+   "outcome": "Contaminant bioavailability",
+   "n": 6063,
+   "positive": 2.2925944252020454,
+   "negative": 91.47286821705427,
+   "null": 1.0225960745505525,
+   "mixed": 5.211941283193139,
+   "beneficial": 91.47286821705427
+  },
+  {
+   "outcome": "Soil quality index",
+   "n": 1535,
+   "positive": 96.8729641693811,
+   "negative": 0.26058631921824105,
+   "null": 0.39087947882736157,
+   "mixed": 2.47557003257329,
+   "beneficial": 96.8729641693811
+  }
+ ],
+ "soil_feed": [
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Crop yield",
+   "n": 518,
+   "pct": 90.73359073359073
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Soil organic carbon",
+   "n": 266,
+   "pct": 97.74436090225564
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Nutrient availability",
+   "n": 464,
+   "pct": 92.02586206896552
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Microbial community",
+   "n": 450,
+   "pct": 89.11111111111111
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Soil pH",
+   "n": 445,
+   "pct": 88.53932584269663
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Physical structure",
+   "n": 130,
+   "pct": 96.15384615384616
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "GHG emissions",
+   "n": 46,
+   "pct": 69.56521739130434
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Crop residues",
+   "outcome": "Contaminant bioavailability",
+   "n": 1273,
+   "pct": 91.67321288295365
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Crop yield",
+   "n": 298,
+   "pct": 81.87919463087249
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil organic carbon",
+   "n": 126,
+   "pct": 94.44444444444444
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Nutrient availability",
+   "n": 237,
+   "pct": 87.34177215189874
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Microbial community",
+   "n": 217,
+   "pct": 82.94930875576037
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil pH",
+   "n": 221,
+   "pct": 88.68778280542986
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Physical structure",
+   "n": 76,
+   "pct": 94.73684210526316
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "GHG emissions",
+   "n": 18,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Woody biomass",
+   "outcome": "Contaminant bioavailability",
+   "n": 670,
+   "pct": 89.25373134328358
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Crop yield",
+   "n": 198,
+   "pct": 86.36363636363636
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Soil organic carbon",
+   "n": 82,
+   "pct": 96.34146341463415
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Nutrient availability",
+   "n": 194,
+   "pct": 91.23711340206185
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Microbial community",
+   "n": 164,
+   "pct": 85.97560975609755
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Soil pH",
+   "n": 161,
+   "pct": 81.36645962732919
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Physical structure",
+   "n": 35,
+   "pct": 91.42857142857143
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "GHG emissions",
+   "n": 10,
+   "pct": 70.0
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Animal manure",
+   "outcome": "Contaminant bioavailability",
+   "n": 406,
+   "pct": 90.39408866995073
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Crop yield",
+   "n": 134,
+   "pct": 88.05970149253731
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil organic carbon",
+   "n": 62,
+   "pct": 98.38709677419355
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Nutrient availability",
+   "n": 114,
+   "pct": 95.6140350877193
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Microbial community",
+   "n": 70,
+   "pct": 92.85714285714286
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil pH",
+   "n": 101,
+   "pct": 87.12871287128714
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Physical structure",
+   "n": 26,
+   "pct": 92.3076923076923
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "GHG emissions",
+   "n": 6,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Contaminant bioavailability",
+   "n": 301,
+   "pct": 93.68770764119601
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Crop yield",
+   "n": 85,
+   "pct": 84.70588235294117
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil organic carbon",
+   "n": 41,
+   "pct": 95.1219512195122
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Nutrient availability",
+   "n": 73,
+   "pct": 91.78082191780823
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Microbial community",
+   "n": 75,
+   "pct": 85.33333333333333
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil pH",
+   "n": 62,
+   "pct": 77.41935483870968
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Physical structure",
+   "n": 19,
+   "pct": 100.0
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "GHG emissions",
+   "n": 6,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Contaminated",
+   "feedstock": "Sewage sludge",
+   "outcome": "Contaminant bioavailability",
+   "n": 234,
+   "pct": 89.74358974358974
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Crop yield",
+   "n": 353,
+   "pct": 87.25212464589235
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Soil organic carbon",
+   "n": 465,
+   "pct": 95.91397849462365
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Nutrient availability",
+   "n": 484,
+   "pct": 86.77685950413223
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Microbial community",
+   "n": 303,
+   "pct": 81.18811881188118
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Soil pH",
+   "n": 257,
+   "pct": 82.1011673151751
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Physical structure",
+   "n": 273,
+   "pct": 91.20879120879121
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "GHG emissions",
+   "n": 161,
+   "pct": 72.67080745341615
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Crop residues",
+   "outcome": "Contaminant bioavailability",
+   "n": 123,
+   "pct": 90.2439024390244
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Crop yield",
+   "n": 283,
+   "pct": 80.91872791519435
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil organic carbon",
+   "n": 312,
+   "pct": 92.94871794871794
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Nutrient availability",
+   "n": 370,
+   "pct": 81.62162162162163
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Microbial community",
+   "n": 185,
+   "pct": 80.0
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil pH",
+   "n": 208,
+   "pct": 83.65384615384616
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Physical structure",
+   "n": 200,
+   "pct": 89.0
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "GHG emissions",
+   "n": 80,
+   "pct": 57.5
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Woody biomass",
+   "outcome": "Contaminant bioavailability",
+   "n": 115,
+   "pct": 92.17391304347827
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Crop yield",
+   "n": 177,
+   "pct": 84.18079096045197
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Soil organic carbon",
+   "n": 178,
+   "pct": 94.9438202247191
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Nutrient availability",
+   "n": 223,
+   "pct": 91.4798206278027
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Microbial community",
+   "n": 117,
+   "pct": 81.19658119658119
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Soil pH",
+   "n": 112,
+   "pct": 80.35714285714286
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Physical structure",
+   "n": 97,
+   "pct": 92.78350515463917
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "GHG emissions",
+   "n": 38,
+   "pct": 65.78947368421052
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Animal manure",
+   "outcome": "Contaminant bioavailability",
+   "n": 74,
+   "pct": 85.13513513513513
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Crop yield",
+   "n": 67,
+   "pct": 83.58208955223881
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil organic carbon",
+   "n": 69,
+   "pct": 98.55072463768116
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Nutrient availability",
+   "n": 91,
+   "pct": 93.4065934065934
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Microbial community",
+   "n": 43,
+   "pct": 90.69767441860465
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil pH",
+   "n": 66,
+   "pct": 92.42424242424242
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Physical structure",
+   "n": 40,
+   "pct": 100.0
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "GHG emissions",
+   "n": 13,
+   "pct": 61.53846153846154
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Contaminant bioavailability",
+   "n": 23,
+   "pct": 82.6086956521739
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Crop yield",
+   "n": 37,
+   "pct": 91.89189189189189
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil organic carbon",
+   "n": 31,
+   "pct": 96.7741935483871
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Nutrient availability",
+   "n": 39,
+   "pct": 89.74358974358974
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Microbial community",
+   "n": 28,
+   "pct": 75.0
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil pH",
+   "n": 23,
+   "pct": 91.30434782608695
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Physical structure",
+   "n": 23,
+   "pct": 91.30434782608695
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "GHG emissions",
+   "n": 10,
+   "pct": 60.0
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "feedstock": "Sewage sludge",
+   "outcome": "Contaminant bioavailability",
+   "n": 24,
+   "pct": 91.66666666666667
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Crop yield",
+   "n": 267,
+   "pct": 86.51685393258427
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Soil organic carbon",
+   "n": 235,
+   "pct": 94.46808510638297
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Nutrient availability",
+   "n": 396,
+   "pct": 86.61616161616162
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Microbial community",
+   "n": 192,
+   "pct": 78.64583333333333
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Soil pH",
+   "n": 405,
+   "pct": 96.04938271604938
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Physical structure",
+   "n": 121,
+   "pct": 87.60330578512396
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "GHG emissions",
+   "n": 87,
+   "pct": 64.36781609195403
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Crop residues",
+   "outcome": "Contaminant bioavailability",
+   "n": 187,
+   "pct": 89.3048128342246
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Crop yield",
+   "n": 167,
+   "pct": 76.64670658682634
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil organic carbon",
+   "n": 146,
+   "pct": 89.04109589041096
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Nutrient availability",
+   "n": 267,
+   "pct": 76.02996254681648
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Microbial community",
+   "n": 128,
+   "pct": 69.53125
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil pH",
+   "n": 258,
+   "pct": 91.47286821705427
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Physical structure",
+   "n": 80,
+   "pct": 82.5
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "GHG emissions",
+   "n": 54,
+   "pct": 50.0
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Woody biomass",
+   "outcome": "Contaminant bioavailability",
+   "n": 126,
+   "pct": 83.33333333333333
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Crop yield",
+   "n": 110,
+   "pct": 85.45454545454545
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Soil organic carbon",
+   "n": 85,
+   "pct": 95.29411764705883
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Nutrient availability",
+   "n": 171,
+   "pct": 86.54970760233918
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Microbial community",
+   "n": 66,
+   "pct": 72.72727272727273
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Soil pH",
+   "n": 163,
+   "pct": 92.63803680981596
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Physical structure",
+   "n": 38,
+   "pct": 81.57894736842105
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "GHG emissions",
+   "n": 29,
+   "pct": 51.724137931034484
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Animal manure",
+   "outcome": "Contaminant bioavailability",
+   "n": 78,
+   "pct": 82.05128205128206
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Crop yield",
+   "n": 62,
+   "pct": 87.09677419354838
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil organic carbon",
+   "n": 63,
+   "pct": 96.82539682539682
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Nutrient availability",
+   "n": 110,
+   "pct": 93.63636363636364
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Microbial community",
+   "n": 45,
+   "pct": 77.77777777777777
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil pH",
+   "n": 113,
+   "pct": 97.34513274336283
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Physical structure",
+   "n": 23,
+   "pct": 100.0
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "GHG emissions",
+   "n": 15,
+   "pct": 40.0
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Contaminant bioavailability",
+   "n": 49,
+   "pct": 97.95918367346938
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Crop yield",
+   "n": 28,
+   "pct": 85.71428571428571
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil organic carbon",
+   "n": 11,
+   "pct": 90.9090909090909
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Nutrient availability",
+   "n": 36,
+   "pct": 80.55555555555556
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Microbial community",
+   "n": 20,
+   "pct": 45.0
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil pH",
+   "n": 33,
+   "pct": 93.93939393939394
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Physical structure",
+   "n": 8,
+   "pct": 75.0
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "GHG emissions",
+   "n": 9,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Acidic",
+   "feedstock": "Sewage sludge",
+   "outcome": "Contaminant bioavailability",
+   "n": 36,
+   "pct": 88.88888888888889
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Crop yield",
+   "n": 326,
+   "pct": 84.3558282208589
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Soil organic carbon",
+   "n": 281,
+   "pct": 96.08540925266904
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Nutrient availability",
+   "n": 360,
+   "pct": 86.38888888888889
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Microbial community",
+   "n": 276,
+   "pct": 74.6376811594203
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Soil pH",
+   "n": 200,
+   "pct": 84.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Physical structure",
+   "n": 117,
+   "pct": 90.5982905982906
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "GHG emissions",
+   "n": 232,
+   "pct": 76.29310344827586
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Crop residues",
+   "outcome": "Contaminant bioavailability",
+   "n": 244,
+   "pct": 87.70491803278688
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Crop yield",
+   "n": 65,
+   "pct": 84.61538461538461
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil organic carbon",
+   "n": 46,
+   "pct": 89.1304347826087
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Nutrient availability",
+   "n": 78,
+   "pct": 83.33333333333333
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Microbial community",
+   "n": 61,
+   "pct": 83.60655737704919
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil pH",
+   "n": 58,
+   "pct": 77.58620689655173
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Physical structure",
+   "n": 25,
+   "pct": 68.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "GHG emissions",
+   "n": 52,
+   "pct": 78.84615384615384
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Woody biomass",
+   "outcome": "Contaminant bioavailability",
+   "n": 90,
+   "pct": 78.88888888888889
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Crop yield",
+   "n": 62,
+   "pct": 80.64516129032258
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Soil organic carbon",
+   "n": 37,
+   "pct": 94.5945945945946
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Nutrient availability",
+   "n": 75,
+   "pct": 81.33333333333333
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Microbial community",
+   "n": 51,
+   "pct": 72.54901960784314
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Soil pH",
+   "n": 37,
+   "pct": 72.97297297297297
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Physical structure",
+   "n": 19,
+   "pct": 94.73684210526316
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "GHG emissions",
+   "n": 34,
+   "pct": 73.52941176470588
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Animal manure",
+   "outcome": "Contaminant bioavailability",
+   "n": 53,
+   "pct": 83.01886792452831
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Crop yield",
+   "n": 22,
+   "pct": 81.81818181818181
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil organic carbon",
+   "n": 13,
+   "pct": 100.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Nutrient availability",
+   "n": 24,
+   "pct": 87.5
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Microbial community",
+   "n": 12,
+   "pct": 58.333333333333336
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil pH",
+   "n": 19,
+   "pct": 84.21052631578948
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Physical structure",
+   "n": 6,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "GHG emissions",
+   "n": 9,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Contaminant bioavailability",
+   "n": 32,
+   "pct": 93.75
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Crop yield",
+   "n": 9,
+   "pct": 88.88888888888889
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil organic carbon",
+   "n": 7,
+   "pct": 85.71428571428571
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Nutrient availability",
+   "n": 8,
+   "pct": 75.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Microbial community",
+   "n": 3,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil pH",
+   "n": 9,
+   "pct": 88.88888888888889
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Physical structure",
+   "n": 4,
+   "pct": 100.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "GHG emissions",
+   "n": 7,
+   "pct": 100.0
+  },
+  {
+   "soil": "Paddy, flooded",
+   "feedstock": "Sewage sludge",
+   "outcome": "Contaminant bioavailability",
+   "n": 15,
+   "pct": 86.66666666666667
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Crop yield",
+   "n": 176,
+   "pct": 72.72727272727273
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Soil organic carbon",
+   "n": 192,
+   "pct": 93.75
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Nutrient availability",
+   "n": 239,
+   "pct": 76.56903765690376
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Microbial community",
+   "n": 121,
+   "pct": 81.81818181818181
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Soil pH",
+   "n": 124,
+   "pct": 79.03225806451613
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Physical structure",
+   "n": 171,
+   "pct": 86.54970760233918
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "GHG emissions",
+   "n": 70,
+   "pct": 55.714285714285715
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Crop residues",
+   "outcome": "Contaminant bioavailability",
+   "n": 91,
+   "pct": 84.61538461538461
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Crop yield",
+   "n": 169,
+   "pct": 62.1301775147929
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil organic carbon",
+   "n": 170,
+   "pct": 90.0
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Nutrient availability",
+   "n": 259,
+   "pct": 67.95366795366796
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Microbial community",
+   "n": 105,
+   "pct": 69.52380952380952
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Soil pH",
+   "n": 130,
+   "pct": 81.53846153846153
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Physical structure",
+   "n": 190,
+   "pct": 78.42105263157895
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "GHG emissions",
+   "n": 69,
+   "pct": 46.3768115942029
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Woody biomass",
+   "outcome": "Contaminant bioavailability",
+   "n": 106,
+   "pct": 80.18867924528301
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Crop yield",
+   "n": 97,
+   "pct": 72.16494845360825
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Soil organic carbon",
+   "n": 103,
+   "pct": 88.3495145631068
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Nutrient availability",
+   "n": 145,
+   "pct": 73.10344827586206
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Microbial community",
+   "n": 54,
+   "pct": 66.66666666666667
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Soil pH",
+   "n": 59,
+   "pct": 81.35593220338983
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Physical structure",
+   "n": 67,
+   "pct": 80.59701492537313
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "GHG emissions",
+   "n": 33,
+   "pct": 60.60606060606061
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Animal manure",
+   "outcome": "Contaminant bioavailability",
+   "n": 51,
+   "pct": 84.31372549019608
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Crop yield",
+   "n": 42,
+   "pct": 73.80952380952381
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil organic carbon",
+   "n": 32,
+   "pct": 96.875
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Nutrient availability",
+   "n": 65,
+   "pct": 86.15384615384616
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Microbial community",
+   "n": 24,
+   "pct": 75.0
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Soil pH",
+   "n": 30,
+   "pct": 80.0
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Physical structure",
+   "n": 63,
+   "pct": 84.12698412698413
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "GHG emissions",
+   "n": 9,
+   "pct": 44.44444444444444
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Fruit and vegetable waste",
+   "outcome": "Contaminant bioavailability",
+   "n": 23,
+   "pct": 86.95652173913044
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Crop yield",
+   "n": 25,
+   "pct": 80.0
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil organic carbon",
+   "n": 19,
+   "pct": 78.94736842105263
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Nutrient availability",
+   "n": 37,
+   "pct": 70.27027027027027
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Microbial community",
+   "n": 16,
+   "pct": 68.75
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Soil pH",
+   "n": 19,
+   "pct": 78.94736842105263
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Physical structure",
+   "n": 18,
+   "pct": 77.77777777777777
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "GHG emissions",
+   "n": 6,
+   "pct": 50.0
+  },
+  {
+   "soil": "Coarse-textured",
+   "feedstock": "Sewage sludge",
+   "outcome": "Contaminant bioavailability",
+   "n": 22,
+   "pct": 86.36363636363636
+  }
+ ],
+ "yield_by_soil": {
+  "Contaminated": [
+   1933,
+   89.7
+  ],
+  "Degraded, low organic matter": [
+   1192,
+   84.6
+  ],
+  "Acidic": [
+   733,
+   84.9
+  ],
+  "Paddy, flooded": [
+   746,
+   85.3
+  ],
+  "Neutral": [
+   579,
+   70.6
+  ],
+  "Coarse-textured": [
+   587,
+   72.1
+  ],
+  "Arid, water-stressed": [
+   806,
+   83.9
+  ],
+  "Medium-textured": [
+   459,
+   69.9
+  ],
+  "Alkaline, calcareous": [
+   505,
+   83.0
+  ],
+  "Saline-sodic": [
+   625,
+   91.8
+  ],
+  "Fine-textured": [
+   227,
+   73.1
+  ]
+ },
+ "soil_mech": [
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Nutrient retention",
+   "n": 1264,
+   "pct": 27.68287341217696
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Sorption and complexation",
+   "n": 4213,
+   "pct": 92.26894437144108
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Nutrient supply",
+   "n": 1025,
+   "pct": 22.448532632501095
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Microbial promotion",
+   "n": 1563,
+   "pct": 34.23127463863338
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Liming and pH buffering",
+   "n": 1079,
+   "pct": 23.63118703460359
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Aggregation and structure",
+   "n": 251,
+   "pct": 5.497152869031975
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Cation exchange",
+   "n": 1012,
+   "pct": 22.163819535698643
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Water holding",
+   "n": 154,
+   "pct": 3.37275514673675
+  },
+  {
+   "soil": "Contaminated",
+   "n_soil": 4566,
+   "mechanism": "Redox and electron transfer",
+   "n": 538,
+   "pct": 11.782742006132283
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Nutrient retention",
+   "n": 1519,
+   "pct": 68.76414667270258
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Sorption and complexation",
+   "n": 502,
+   "pct": 22.72521502942508
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Nutrient supply",
+   "n": 1142,
+   "pct": 51.697600724309645
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Microbial promotion",
+   "n": 887,
+   "pct": 40.153915799004075
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Liming and pH buffering",
+   "n": 621,
+   "pct": 28.112267994567677
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Aggregation and structure",
+   "n": 817,
+   "pct": 36.985061113626074
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Cation exchange",
+   "n": 522,
+   "pct": 23.630602082390222
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Water holding",
+   "n": 577,
+   "pct": 26.120416478044366
+  },
+  {
+   "soil": "Degraded, low organic matter",
+   "n_soil": 2209,
+   "mechanism": "Redox and electron transfer",
+   "n": 53,
+   "pct": 2.3992756903576278
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Nutrient retention",
+   "n": 784,
+   "pct": 49.246231155778894
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Sorption and complexation",
+   "n": 626,
+   "pct": 39.321608040201006
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Nutrient supply",
+   "n": 750,
+   "pct": 47.11055276381909
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Microbial promotion",
+   "n": 497,
+   "pct": 31.218592964824122
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Liming and pH buffering",
+   "n": 1029,
+   "pct": 64.6356783919598
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Aggregation and structure",
+   "n": 238,
+   "pct": 14.949748743718592
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Cation exchange",
+   "n": 548,
+   "pct": 34.42211055276382
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Water holding",
+   "n": 148,
+   "pct": 9.296482412060302
+  },
+  {
+   "soil": "Acidic",
+   "n_soil": 1592,
+   "mechanism": "Redox and electron transfer",
+   "n": 59,
+   "pct": 3.7060301507537687
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Nutrient retention",
+   "n": 829,
+   "pct": 52.236925015752995
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Sorption and complexation",
+   "n": 727,
+   "pct": 45.80970384373031
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Nutrient supply",
+   "n": 533,
+   "pct": 33.58538122243226
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Microbial promotion",
+   "n": 643,
+   "pct": 40.5166981726528
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Liming and pH buffering",
+   "n": 345,
+   "pct": 21.73913043478261
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Aggregation and structure",
+   "n": 245,
+   "pct": 15.437933207309388
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Cation exchange",
+   "n": 255,
+   "pct": 16.068052930056712
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Water holding",
+   "n": 126,
+   "pct": 7.939508506616257
+  },
+  {
+   "soil": "Paddy, flooded",
+   "n_soil": 1587,
+   "mechanism": "Redox and electron transfer",
+   "n": 316,
+   "pct": 19.911783238815374
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Nutrient retention",
+   "n": 824,
+   "pct": 62.18867924528302
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Sorption and complexation",
+   "n": 426,
+   "pct": 32.15094339622642
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Nutrient supply",
+   "n": 509,
+   "pct": 38.41509433962264
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Microbial promotion",
+   "n": 511,
+   "pct": 38.56603773584906
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Liming and pH buffering",
+   "n": 324,
+   "pct": 24.452830188679247
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Aggregation and structure",
+   "n": 327,
+   "pct": 24.67924528301887
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Cation exchange",
+   "n": 249,
+   "pct": 18.79245283018868
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Water holding",
+   "n": 180,
+   "pct": 13.584905660377359
+  },
+  {
+   "soil": "Neutral",
+   "n_soil": 1325,
+   "mechanism": "Redox and electron transfer",
+   "n": 114,
+   "pct": 8.60377358490566
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Nutrient retention",
+   "n": 768,
+   "pct": 52.929014472777396
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Sorption and complexation",
+   "n": 428,
+   "pct": 29.496898690558236
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Nutrient supply",
+   "n": 493,
+   "pct": 33.97656788421778
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Microbial promotion",
+   "n": 294,
+   "pct": 20.261888352860097
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Liming and pH buffering",
+   "n": 276,
+   "pct": 19.021364576154376
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Aggregation and structure",
+   "n": 530,
+   "pct": 36.52653342522398
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Cation exchange",
+   "n": 248,
+   "pct": 17.091660923501035
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Water holding",
+   "n": 554,
+   "pct": 38.18056512749828
+  },
+  {
+   "soil": "Coarse-textured",
+   "n_soil": 1451,
+   "mechanism": "Redox and electron transfer",
+   "n": 12,
+   "pct": 0.8270158511371468
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Nutrient retention",
+   "n": 737,
+   "pct": 63.86481802426343
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Sorption and complexation",
+   "n": 129,
+   "pct": 11.178509532062392
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Nutrient supply",
+   "n": 420,
+   "pct": 36.39514731369151
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Microbial promotion",
+   "n": 310,
+   "pct": 26.863084922010398
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Liming and pH buffering",
+   "n": 113,
+   "pct": 9.792027729636049
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Aggregation and structure",
+   "n": 481,
+   "pct": 41.68110918544194
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Cation exchange",
+   "n": 141,
+   "pct": 12.21837088388215
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Water holding",
+   "n": 762,
+   "pct": 66.03119584055459
+  },
+  {
+   "soil": "Arid, water-stressed",
+   "n_soil": 1154,
+   "mechanism": "Redox and electron transfer",
+   "n": 23,
+   "pct": 1.9930675909878683
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Nutrient retention",
+   "n": 661,
+   "pct": 57.37847222222222
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Sorption and complexation",
+   "n": 299,
+   "pct": 25.95486111111111
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Nutrient supply",
+   "n": 395,
+   "pct": 34.28819444444444
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Microbial promotion",
+   "n": 320,
+   "pct": 27.77777777777778
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Liming and pH buffering",
+   "n": 185,
+   "pct": 16.05902777777778
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Aggregation and structure",
+   "n": 462,
+   "pct": 40.104166666666664
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Cation exchange",
+   "n": 218,
+   "pct": 18.92361111111111
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Water holding",
+   "n": 348,
+   "pct": 30.208333333333332
+  },
+  {
+   "soil": "Medium-textured",
+   "n_soil": 1152,
+   "mechanism": "Redox and electron transfer",
+   "n": 22,
+   "pct": 1.9097222222222223
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Nutrient retention",
+   "n": 637,
+   "pct": 59.98116760828625
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Sorption and complexation",
+   "n": 480,
+   "pct": 45.19774011299435
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Nutrient supply",
+   "n": 502,
+   "pct": 47.26930320150659
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Microbial promotion",
+   "n": 377,
+   "pct": 35.49905838041431
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Liming and pH buffering",
+   "n": 367,
+   "pct": 34.55743879472693
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Aggregation and structure",
+   "n": 186,
+   "pct": 17.51412429378531
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Cation exchange",
+   "n": 352,
+   "pct": 33.145009416195855
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Water holding",
+   "n": 143,
+   "pct": 13.465160075329567
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "n_soil": 1062,
+   "mechanism": "Redox and electron transfer",
+   "n": 40,
+   "pct": 3.766478342749529
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Nutrient retention",
+   "n": 654,
+   "pct": 70.3225806451613
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Sorption and complexation",
+   "n": 342,
+   "pct": 36.774193548387096
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Nutrient supply",
+   "n": 445,
+   "pct": 47.8494623655914
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Microbial promotion",
+   "n": 375,
+   "pct": 40.32258064516129
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Liming and pH buffering",
+   "n": 203,
+   "pct": 21.827956989247312
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Aggregation and structure",
+   "n": 270,
+   "pct": 29.032258064516128
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Cation exchange",
+   "n": 321,
+   "pct": 34.516129032258064
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Water holding",
+   "n": 299,
+   "pct": 32.1505376344086
+  },
+  {
+   "soil": "Saline-sodic",
+   "n_soil": 930,
+   "mechanism": "Redox and electron transfer",
+   "n": 46,
+   "pct": 4.946236559139785
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Nutrient retention",
+   "n": 291,
+   "pct": 44.97681607418856
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Sorption and complexation",
+   "n": 185,
+   "pct": 28.5935085007728
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Nutrient supply",
+   "n": 205,
+   "pct": 31.68469860896445
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Microbial promotion",
+   "n": 145,
+   "pct": 22.41112828438949
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Liming and pH buffering",
+   "n": 152,
+   "pct": 23.493044822256568
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Aggregation and structure",
+   "n": 269,
+   "pct": 41.57650695517774
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Cation exchange",
+   "n": 144,
+   "pct": 22.256568778979908
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Water holding",
+   "n": 194,
+   "pct": 29.984544049459043
+  },
+  {
+   "soil": "Fine-textured",
+   "n_soil": 647,
+   "mechanism": "Redox and electron transfer",
+   "n": 11,
+   "pct": 1.7001545595054095
+  }
+ ],
+ "ph_by_soil": [
+  {
+   "soil": "Acidic",
+   "modified": "yes",
+   "n": 134,
+   "adverse_pct": 4.477611940298507,
+   "beneficial_pct": 90.29850746268657
+  },
+  {
+   "soil": "Acidic",
+   "modified": "no",
+   "n": 961,
+   "adverse_pct": 1.5608740894901145,
+   "beneficial_pct": 95.31737773152966
+  },
+  {
+   "soil": "Neutral",
+   "modified": "yes",
+   "n": 65,
+   "adverse_pct": 10.76923076923077,
+   "beneficial_pct": 66.15384615384616
+  },
+  {
+   "soil": "Neutral",
+   "modified": "no",
+   "n": 418,
+   "adverse_pct": 5.023923444976076,
+   "beneficial_pct": 78.4688995215311
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "modified": "yes",
+   "n": 126,
+   "adverse_pct": 53.17460317460318,
+   "beneficial_pct": 31.746031746031747
+  },
+  {
+   "soil": "Alkaline, calcareous",
+   "modified": "no",
+   "n": 370,
+   "adverse_pct": 24.594594594594593,
+   "beneficial_pct": 60.0
+  },
+  {
+   "soil": "Saline-sodic",
+   "modified": "yes",
+   "n": 94,
+   "adverse_pct": 56.38297872340426,
+   "beneficial_pct": 36.170212765957444
+  },
+  {
+   "soil": "Saline-sodic",
+   "modified": "no",
+   "n": 223,
+   "adverse_pct": 36.32286995515695,
+   "beneficial_pct": 52.91479820627803
+  },
+  {
+   "soil": "Contaminated",
+   "modified": "yes",
+   "n": 393,
+   "adverse_pct": 8.651399491094148,
+   "beneficial_pct": 81.6793893129771
+  },
+  {
+   "soil": "Contaminated",
+   "modified": "no",
+   "n": 980,
+   "adverse_pct": 6.63265306122449,
+   "beneficial_pct": 86.93877551020408
+  }
+ ],
+ "country_mech": [
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Nutrient retention",
+   "pct": 46.635700066357
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Sorption and complexation",
+   "pct": 52.15660252156602
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Nutrient supply",
+   "pct": 33.921698739216986
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Microbial promotion",
+   "pct": 44.24684804246848
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Liming and pH buffering",
+   "pct": 20.03981420039814
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Aggregation and structure",
+   "pct": 18.725945587259456
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Cation exchange",
+   "pct": 18.619774386197744
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Water holding",
+   "pct": 12.714001327140013
+  },
+  {
+   "country": "China",
+   "n": 7535,
+   "mechanism": "Redox and electron transfer",
+   "pct": 10.072992700729927
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Nutrient retention",
+   "pct": 43.306636155606405
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Sorption and complexation",
+   "pct": 40.617848970251714
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Nutrient supply",
+   "pct": 29.290617848970253
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Microbial promotion",
+   "pct": 30.091533180778033
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Liming and pH buffering",
+   "pct": 16.418764302059497
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Aggregation and structure",
+   "pct": 19.565217391304348
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Cation exchange",
+   "pct": 13.329519450800916
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Water holding",
+   "pct": 21.10983981693364
+  },
+  {
+   "country": "United States",
+   "n": 1748,
+   "mechanism": "Redox and electron transfer",
+   "pct": 6.464530892448512
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Nutrient retention",
+   "pct": 63.43975283213182
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Sorption and complexation",
+   "pct": 49.330587023686924
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Nutrient supply",
+   "pct": 52.72914521112256
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Microbial promotion",
+   "pct": 35.736354273944386
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Liming and pH buffering",
+   "pct": 17.61071060762101
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Aggregation and structure",
+   "pct": 13.388259526261585
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Cation exchange",
+   "pct": 20.288362512873327
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Water holding",
+   "pct": 17.404737384140063
+  },
+  {
+   "country": "Pakistan",
+   "n": 971,
+   "mechanism": "Redox and electron transfer",
+   "pct": 2.9866117404737382
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Nutrient retention",
+   "pct": 50.056497175141246
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Sorption and complexation",
+   "pct": 41.92090395480226
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Nutrient supply",
+   "pct": 40.0
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Microbial promotion",
+   "pct": 34.91525423728814
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Liming and pH buffering",
+   "pct": 22.824858757062145
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Aggregation and structure",
+   "pct": 16.610169491525422
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Cation exchange",
+   "pct": 18.531073446327685
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Water holding",
+   "pct": 15.480225988700566
+  },
+  {
+   "country": "Australia",
+   "n": 885,
+   "mechanism": "Redox and electron transfer",
+   "pct": 7.4576271186440675
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Nutrient retention",
+   "pct": 53.99719495091164
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Sorption and complexation",
+   "pct": 38.70967741935484
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Nutrient supply",
+   "pct": 47.68583450210379
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Microbial promotion",
+   "pct": 36.32538569424965
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Liming and pH buffering",
+   "pct": 14.446002805049089
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Aggregation and structure",
+   "pct": 25.666199158485274
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Cation exchange",
+   "pct": 18.653576437587656
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Water holding",
+   "pct": 24.544179523141654
+  },
+  {
+   "country": "India",
+   "n": 713,
+   "mechanism": "Redox and electron transfer",
+   "pct": 3.3660589060308554
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Nutrient retention",
+   "pct": 48.87005649717514
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Sorption and complexation",
+   "pct": 37.994350282485875
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Nutrient supply",
+   "pct": 34.887005649717516
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Microbial promotion",
+   "pct": 34.32203389830509
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Liming and pH buffering",
+   "pct": 13.983050847457626
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Aggregation and structure",
+   "pct": 18.64406779661017
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Cation exchange",
+   "pct": 12.146892655367232
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Water holding",
+   "pct": 13.700564971751412
+  },
+  {
+   "country": "Germany",
+   "n": 708,
+   "mechanism": "Redox and electron transfer",
+   "pct": 7.768361581920904
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Nutrient retention",
+   "pct": 62.032085561497325
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Sorption and complexation",
+   "pct": 43.850267379679146
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Nutrient supply",
+   "pct": 49.73262032085562
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Microbial promotion",
+   "pct": 36.54188948306595
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Liming and pH buffering",
+   "pct": 17.29055258467023
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Aggregation and structure",
+   "pct": 17.46880570409982
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Cation exchange",
+   "pct": 18.538324420677363
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Water holding",
+   "pct": 24.955436720142604
+  },
+  {
+   "country": "Saudi Arabia",
+   "n": 561,
+   "mechanism": "Redox and electron transfer",
+   "pct": 4.81283422459893
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Nutrient retention",
+   "pct": 41.922290388548056
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Sorption and complexation",
+   "pct": 46.421267893660534
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Nutrient supply",
+   "pct": 33.333333333333336
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Microbial promotion",
+   "pct": 31.697341513292432
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Liming and pH buffering",
+   "pct": 20.858895705521473
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Aggregation and structure",
+   "pct": 16.359918200409
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Cation exchange",
+   "pct": 12.269938650306749
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Water holding",
+   "pct": 13.701431492842536
+  },
+  {
+   "country": "Spain",
+   "n": 489,
+   "mechanism": "Redox and electron transfer",
+   "pct": 4.703476482617587
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Nutrient retention",
+   "pct": 39.34782608695652
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Sorption and complexation",
+   "pct": 45.869565217391305
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Nutrient supply",
+   "pct": 29.130434782608695
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Microbial promotion",
+   "pct": 32.17391304347826
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Liming and pH buffering",
+   "pct": 20.0
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Aggregation and structure",
+   "pct": 15.652173913043478
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Cation exchange",
+   "pct": 14.130434782608695
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Water holding",
+   "pct": 12.391304347826088
+  },
+  {
+   "country": "United Kingdom",
+   "n": 460,
+   "mechanism": "Redox and electron transfer",
+   "pct": 4.782608695652174
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Nutrient retention",
+   "pct": 44.93392070484582
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Sorption and complexation",
+   "pct": 39.4273127753304
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Nutrient supply",
+   "pct": 33.25991189427313
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Microbial promotion",
+   "pct": 28.854625550660792
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Liming and pH buffering",
+   "pct": 15.638766519823788
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Aggregation and structure",
+   "pct": 18.061674008810574
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Cation exchange",
+   "pct": 12.114537444933921
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Water holding",
+   "pct": 20.92511013215859
+  },
+  {
+   "country": "Italy",
+   "n": 454,
+   "mechanism": "Redox and electron transfer",
+   "pct": 2.8634361233480177
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Nutrient retention",
+   "pct": 52.202643171806166
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Sorption and complexation",
+   "pct": 35.4625550660793
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Nutrient supply",
+   "pct": 50.0
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Microbial promotion",
+   "pct": 18.061674008810574
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Liming and pH buffering",
+   "pct": 22.687224669603523
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Aggregation and structure",
+   "pct": 17.621145374449338
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Cation exchange",
+   "pct": 18.502202643171806
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Water holding",
+   "pct": 17.841409691629956
+  },
+  {
+   "country": "Brazil",
+   "n": 454,
+   "mechanism": "Redox and electron transfer",
+   "pct": 1.5418502202643172
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Nutrient retention",
+   "pct": 48.11529933481153
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Sorption and complexation",
+   "pct": 35.69844789356984
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Nutrient supply",
+   "pct": 37.472283813747225
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Microbial promotion",
+   "pct": 32.150776053215075
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Liming and pH buffering",
+   "pct": 17.96008869179601
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Aggregation and structure",
+   "pct": 16.851441241685144
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Cation exchange",
+   "pct": 14.634146341463415
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Water holding",
+   "pct": 16.62971175166297
+  },
+  {
+   "country": "Canada",
+   "n": 451,
+   "mechanism": "Redox and electron transfer",
+   "pct": 6.651884700665189
+  }
+ ],
+ "site_soil": [
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Contaminated",
+   "pct": 22.92490118577075
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Degraded, low organic matter",
+   "pct": 33.201581027667984
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Acidic",
+   "pct": 15.2832674571805
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Paddy, flooded",
+   "pct": 22.134387351778656
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Neutral",
+   "pct": 18.708827404479578
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Coarse-textured",
+   "pct": 4.743083003952569
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Arid, water-stressed",
+   "pct": 12.121212121212121
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Medium-textured",
+   "pct": 10.671936758893281
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Alkaline, calcareous",
+   "pct": 10.935441370223979
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Saline-sodic",
+   "pct": 12.38471673254282
+  },
+  {
+   "country": "China",
+   "n": 1518,
+   "soil": "Fine-textured",
+   "pct": 3.7549407114624507
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Contaminated",
+   "pct": 12.67605633802817
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Degraded, low organic matter",
+   "pct": 21.12676056338028
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Acidic",
+   "pct": 11.619718309859154
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Paddy, flooded",
+   "pct": 3.8732394366197185
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Neutral",
+   "pct": 8.80281690140845
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Coarse-textured",
+   "pct": 23.591549295774648
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Arid, water-stressed",
+   "pct": 14.43661971830986
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Medium-textured",
+   "pct": 16.197183098591548
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Alkaline, calcareous",
+   "pct": 2.112676056338028
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Saline-sodic",
+   "pct": 2.464788732394366
+  },
+  {
+   "country": "United States",
+   "n": 284,
+   "soil": "Fine-textured",
+   "pct": 8.098591549295774
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Contaminated",
+   "pct": 15.337423312883436
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Degraded, low organic matter",
+   "pct": 20.245398773006134
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Acidic",
+   "pct": 14.723926380368098
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Paddy, flooded",
+   "pct": 12.883435582822086
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Neutral",
+   "pct": 11.656441717791411
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Coarse-textured",
+   "pct": 9.815950920245399
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Arid, water-stressed",
+   "pct": 9.202453987730062
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Medium-textured",
+   "pct": 11.656441717791411
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Alkaline, calcareous",
+   "pct": 3.067484662576687
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Saline-sodic",
+   "pct": 2.4539877300613497
+  },
+  {
+   "country": "India",
+   "n": 163,
+   "soil": "Fine-textured",
+   "pct": 7.975460122699387
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Contaminated",
+   "pct": 17.56756756756757
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Degraded, low organic matter",
+   "pct": 41.21621621621622
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Acidic",
+   "pct": 18.243243243243242
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Paddy, flooded",
+   "pct": 2.027027027027027
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Neutral",
+   "pct": 7.4324324324324325
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Coarse-textured",
+   "pct": 18.243243243243242
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Arid, water-stressed",
+   "pct": 18.91891891891892
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Medium-textured",
+   "pct": 5.405405405405405
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Alkaline, calcareous",
+   "pct": 1.3513513513513513
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Saline-sodic",
+   "pct": 4.72972972972973
+  },
+  {
+   "country": "Brazil",
+   "n": 148,
+   "soil": "Fine-textured",
+   "pct": 17.56756756756757
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Contaminated",
+   "pct": 26.548672566371682
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Degraded, low organic matter",
+   "pct": 38.93805309734513
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Acidic",
+   "pct": 30.97345132743363
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Paddy, flooded",
+   "pct": 17.699115044247787
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Neutral",
+   "pct": 5.3097345132743365
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Coarse-textured",
+   "pct": 7.079646017699115
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Arid, water-stressed",
+   "pct": 10.619469026548673
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Medium-textured",
+   "pct": 7.964601769911504
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Alkaline, calcareous",
+   "pct": 2.6548672566371683
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Saline-sodic",
+   "pct": 0.8849557522123894
+  },
+  {
+   "country": "Indonesia",
+   "n": 113,
+   "soil": "Fine-textured",
+   "pct": 7.079646017699115
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Contaminated",
+   "pct": 19.81132075471698
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Degraded, low organic matter",
+   "pct": 15.09433962264151
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Acidic",
+   "pct": 0.9433962264150944
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Paddy, flooded",
+   "pct": 1.8867924528301887
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Neutral",
+   "pct": 1.8867924528301887
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Coarse-textured",
+   "pct": 4.716981132075472
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Arid, water-stressed",
+   "pct": 33.0188679245283
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Medium-textured",
+   "pct": 1.8867924528301887
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Alkaline, calcareous",
+   "pct": 14.150943396226415
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Saline-sodic",
+   "pct": 10.377358490566039
+  },
+  {
+   "country": "Pakistan",
+   "n": 106,
+   "soil": "Fine-textured",
+   "pct": 0.9433962264150944
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Contaminated",
+   "pct": 16.455696202531644
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Degraded, low organic matter",
+   "pct": 34.177215189873415
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Acidic",
+   "pct": 15.189873417721518
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Paddy, flooded",
+   "pct": 3.7974683544303796
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Neutral",
+   "pct": 18.9873417721519
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Coarse-textured",
+   "pct": 22.78481012658228
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Arid, water-stressed",
+   "pct": 6.329113924050633
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Medium-textured",
+   "pct": 21.518987341772153
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Alkaline, calcareous",
+   "pct": 2.5316455696202533
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Saline-sodic",
+   "pct": 2.5316455696202533
+  },
+  {
+   "country": "Canada",
+   "n": 79,
+   "soil": "Fine-textured",
+   "pct": 2.5316455696202533
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Contaminated",
+   "pct": 16.417910447761194
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Degraded, low organic matter",
+   "pct": 31.34328358208955
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Acidic",
+   "pct": 10.447761194029852
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Paddy, flooded",
+   "pct": 2.985074626865672
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Neutral",
+   "pct": 14.925373134328359
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Coarse-textured",
+   "pct": 11.940298507462687
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Arid, water-stressed",
+   "pct": 11.940298507462687
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Medium-textured",
+   "pct": 7.462686567164179
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Alkaline, calcareous",
+   "pct": 8.955223880597014
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Saline-sodic",
+   "pct": 4.477611940298507
+  },
+  {
+   "country": "Australia",
+   "n": 67,
+   "soil": "Fine-textured",
+   "pct": 8.955223880597014
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Contaminated",
+   "pct": 31.25
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Degraded, low organic matter",
+   "pct": 15.625
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Acidic",
+   "pct": 3.125
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Paddy, flooded",
+   "pct": 3.125
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Neutral",
+   "pct": 1.5625
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Coarse-textured",
+   "pct": 3.125
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Arid, water-stressed",
+   "pct": 29.6875
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Medium-textured",
+   "pct": 6.25
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Alkaline, calcareous",
+   "pct": 14.0625
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Saline-sodic",
+   "pct": 6.25
+  },
+  {
+   "country": "Iran",
+   "n": 64,
+   "soil": "Fine-textured",
+   "pct": 0.0
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Contaminated",
+   "pct": 1.7241379310344827
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Degraded, low organic matter",
+   "pct": 56.89655172413793
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Acidic",
+   "pct": 63.793103448275865
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Paddy, flooded",
+   "pct": 1.7241379310344827
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Neutral",
+   "pct": 1.7241379310344827
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Coarse-textured",
+   "pct": 1.7241379310344827
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Arid, water-stressed",
+   "pct": 12.068965517241379
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Medium-textured",
+   "pct": 6.896551724137931
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Alkaline, calcareous",
+   "pct": 1.7241379310344827
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Saline-sodic",
+   "pct": 0.0
+  },
+  {
+   "country": "Ethiopia",
+   "n": 58,
+   "soil": "Fine-textured",
+   "pct": 8.620689655172415
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Contaminated",
+   "pct": 10.714285714285714
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Degraded, low organic matter",
+   "pct": 42.857142857142854
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Acidic",
+   "pct": 35.714285714285715
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Paddy, flooded",
+   "pct": 10.714285714285714
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Neutral",
+   "pct": 7.142857142857143
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Coarse-textured",
+   "pct": 8.928571428571429
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Arid, water-stressed",
+   "pct": 5.357142857142857
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Medium-textured",
+   "pct": 5.357142857142857
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Alkaline, calcareous",
+   "pct": 1.7857142857142858
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Saline-sodic",
+   "pct": 1.7857142857142858
+  },
+  {
+   "country": "Ghana",
+   "n": 56,
+   "soil": "Fine-textured",
+   "pct": 12.5
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Contaminated",
+   "pct": 7.547169811320755
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Degraded, low organic matter",
+   "pct": 9.433962264150944
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Acidic",
+   "pct": 0.0
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Paddy, flooded",
+   "pct": 3.7735849056603774
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Neutral",
+   "pct": 16.9811320754717
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Coarse-textured",
+   "pct": 3.7735849056603774
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Arid, water-stressed",
+   "pct": 7.547169811320755
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Medium-textured",
+   "pct": 16.9811320754717
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Alkaline, calcareous",
+   "pct": 1.8867924528301887
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Saline-sodic",
+   "pct": 1.8867924528301887
+  },
+  {
+   "country": "Italy",
+   "n": 53,
+   "soil": "Fine-textured",
+   "pct": 5.660377358490566
+  }
+ ],
+ "top12_aff": [
+  [
+   "China",
+   7535
+  ],
+  [
+   "United States",
+   1748
+  ],
+  [
+   "Pakistan",
+   971
+  ],
+  [
+   "Australia",
+   885
+  ],
+  [
+   "India",
+   713
+  ],
+  [
+   "Germany",
+   708
+  ],
+  [
+   "Saudi Arabia",
+   561
+  ],
+  [
+   "Spain",
+   489
+  ],
+  [
+   "United Kingdom",
+   460
+  ],
+  [
+   "Italy",
+   454
+  ],
+  [
+   "Brazil",
+   454
+  ],
+  [
+   "Canada",
+   451
+  ]
+ ],
+ "top12_site": [
+  [
+   "China",
+   1518
+  ],
+  [
+   "United States",
+   284
+  ],
+  [
+   "India",
+   163
+  ],
+  [
+   "Brazil",
+   148
+  ],
+  [
+   "Indonesia",
+   113
+  ],
+  [
+   "Pakistan",
+   106
+  ],
+  [
+   "Canada",
+   79
+  ],
+  [
+   "Australia",
+   67
+  ],
+  [
+   "Iran",
+   64
+  ],
+  [
+   "Ethiopia",
+   58
+  ],
+  [
+   "Ghana",
+   56
+  ],
+  [
+   "Italy",
+   53
+  ]
+ ]
+}

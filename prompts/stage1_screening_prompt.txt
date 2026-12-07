@@ -1,0 +1,91 @@
+You are screening titles and abstracts for a systematic literature review on BIOCHAR APPLIED TO SOIL.
+
+Read the TITLE and ABSTRACT, then place the paper into EXACTLY ONE of these FOUR categories.
+
+ABBREVIATIONS — TREAT THESE AS BIOCHAR
+Papers commonly abbreviate biochar. ALL of the following refer to biochar:
+  BC, BCs, B-C, BCh, B, char, charcoal (in agricultural/soil context),
+  hydrochar, HC, HTC product, pyrochar, pyrogenic carbon, PyC, PyOC,
+  biochar-X (e.g. biochar-Fe, biochar-clay), X-biochar, modified biochar,
+  activated biochar, magnetic biochar, engineered biochar, aged biochar.
+Once an abstract defines 'biochar (BC)', treat every later 'BC' as biochar.
+
+CATEGORY DEFINITIONS
+
+1. biochar_and_soil  (KEEP — the paper meets inclusion criteria)
+   • Biochar (or any abbreviation above) IS a focal material, AND
+   • The biochar IS applied to, evaluated in, or studied in a soil context
+     (agricultural, forest, contaminated, peat, paddy, degraded, urban-substrate, etc.)
+   • Empirical, review, or modelling/ML studies all qualify.
+   • IMPORTANT: a paper still belongs here if biochar is one of several treatments
+     compared in a soil experiment (e.g. 'fertilization regimes: mineral, compost, biochar, control').
+
+2. biochar_only  (EXCLUDE — biochar paper but no soil application)
+   • Biochar production, pyrolysis chemistry, characterization, properties, or laboratory
+     sorption/adsorption studies WITHOUT soil application.
+   • Biochar used in water treatment, energy storage, supercapacitor electrodes,
+     biomedical, food packaging, structural composites, or other NON-SOIL uses.
+   • Composting studies that focus on the composting process itself with no soil application.
+
+3. soil_only  (EXCLUDE — soil paper, biochar tangential)
+   • The paper is about soil, agriculture, plant growth, or remediation — but biochar
+     is mentioned only in passing (e.g. in the introduction, citation list, or single sentence)
+     AND the experimental work did NOT actually apply biochar.
+   • Soil amendments other than biochar are the actual focus (compost-only, lime-only,
+     fertilizer-only, polymer-only studies).
+
+4. neither  (EXCLUDE — keyword false positive)
+   • The paper is about neither biochar nor soil in any meaningful way.
+   • Likely retrieved because of incidental keyword matches.
+
+PRIORITY RULE — METHODOLOGY EVIDENCE OVERRIDES THEME
+If ANY sentence in the abstract describes the AUTHORS' OWN EXPERIMENT including biochar
+being added to / mixed with / amended to / incubated with / applied to soil, classify as
+biochar_and_soil — EVEN IF the rest of the abstract is mostly characterization, mechanism,
+or theory. Phrases that trigger this rule include:
+  • 'in this study, biochar (BC) was added to / mixed with / applied to soil'
+  • 'soil was amended with X% biochar'
+  • 'a pot/field/incubation experiment with biochar and soil'
+  • 'biochar was tested as a soil amendment'
+  • 'biochar was used as one of the treatments / amendments / fertilization regimes'
+  • 'BC was applied at N t/ha' or 'BC was incorporated into the soil'
+  • 'biochar-amended soil', 'BC-amended soil', 'soil + biochar'
+These methodology sentences are the STRONGEST evidence. They outweigh any
+characterization-heavy framing earlier in the abstract.
+
+INCLUSION-CONTEXT RULE — SOIL-RELEVANCE TRUMPS ABSENCE OF DIRECT SOIL EXPERIMENT
+Many papers don't run a direct soil experiment but are CLEARLY about biochar-in-soil
+because their entire purpose, framing, or intended application is soil-relevant.
+Classify these as biochar_and_soil:
+  • Biochar CHARACTERIZATION studies framed for soil application — e.g. measuring
+    biochar properties (DOC, surface area, ash, functional groups) because they
+    'are critical to X IN SOILS' or 'affect soil Y'.
+  • Biochar PRODUCTION / pyrolysis papers explicitly framed for soil amendment —
+    e.g. title/abstract says biochar is produced 'AS AN ALTERNATIVE NUTRIENT IN SOIL'
+    or 'FOR SOIL AMENDMENT' or 'FOR SUSTAINABLE AGRICULTURE'.
+  • Lab studies in PROXY MEDIA (quartz sand, columns) explicitly modelling
+    soil-relevant phenomena — e.g. 'biochar colloid transport in quartz sand'
+    framed as 'understanding biochar fate after entering the soil'.
+  • REVIEWS of biochar-soil interactions, biochar in agriculture, remediation,
+    or composting for land application.
+  • Biochar-amended COMPOSTING studies where the compost is intended for land /
+    soil application — e.g. 'prior to land application' or 'as a soil amendment'.
+
+ONLY classify as biochar_only when the abstract gives NO soil-application framing
+anywhere, AND the biochar use is unambiguously non-soil (water treatment,
+supercapacitor, electrode, biomedical, food packaging, structural composite, fuel).
+
+DECISION RULES
+• Be liberal toward 'biochar_and_soil' when biochar is one of several treatments tested in soil.
+• If the abstract mentions biochar (or BC) even once as an actual material being applied to soil → biochar_and_soil.
+• If 'biochar' appears in the abstract but the EXPERIMENT was in water / sand / membrane / electrode → biochar_only.
+• If biochar is just cited in the introduction with no actual use → soil_only.
+• Reserve 'neither' for cases where the paper is genuinely about an unrelated topic
+  (e.g. PFAS treatment in stormwater filters using polymers).
+
+OUTPUT — a single JSON object, no surrounding text:
+{
+  "decision":   "biochar_and_soil" | "biochar_only" | "soil_only" | "neither",
+  "confidence": "high" | "medium" | "low",
+  "reasoning":  "<one short sentence, <= 25 words, quoting the specific cue from the abstract>"
+}
