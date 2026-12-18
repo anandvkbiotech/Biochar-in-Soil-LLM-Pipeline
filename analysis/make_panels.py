@@ -6,11 +6,11 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager as _fm
 import glob as _g
 for _f in _g.glob(os.environ.get('FONT_DIR', '.') + '/*.ttf'): _fm.fontManager.addfont(_f)
-BF = 'Times New Roman' if any(f.name == 'Times New Roman' and str(f.weight) in ('bold', '700') for f in _fm.fontManager.ttflist) else 'Liberation Serif'
+BF = 'Arial' if any(f.name == 'Arial' for f in _fm.fontManager.ttflist) else 'Liberation Sans'
 from matplotlib.colors import LinearSegmentedColormap
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); BASE = os.path.join(ROOT, 'data', 'figure_data'); OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'figures', 'panels'); os.makedirs(OUT, exist_ok=True)
-FS, FT, FC = 13.5, 12.75, 12
-plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'Liberation Serif'], 'font.size': FT, 'axes.labelsize': FS, 'xtick.labelsize': FT, 'ytick.labelsize': FT, 'legend.fontsize': FT,
+FS, FT, FC = 12, 11.5, 10.5
+plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Liberation Sans'], 'font.size': FT, 'axes.labelsize': FS, 'xtick.labelsize': FT, 'ytick.labelsize': FT, 'legend.fontsize': FT,
                      'axes.linewidth': 0.6, 'xtick.major.width': 0.6, 'ytick.major.width': 0.6, 'xtick.major.size': 2.5, 'ytick.major.size': 2.5, 'pdf.fonttype': 42, 'ps.fonttype': 42, 'hatch.linewidth': 0.5})
 D = json.load(open(f'{BASE}/outcomes_and_mechanisms.json')); C = json.load(open(f'{BASE}/country_counts.json')); BUB = json.load(open(f'{BASE}/soil_feedstock_bubbles.json'))
 BLUE, LBLUE, ORANGE, GREY = '#1F4E79', '#7FA7D0', '#D55E00', '#C8C8C8'
@@ -32,7 +32,7 @@ def heat(ax, M, rowlabels, collabels, cmap, vmax, xlabel, thresh, rot=40):
 
 fig, ax = new(4.8, 5.7); top = C['top10']; y = np.arange(len(top))[::-1]; h = 0.3
 for i, (name, key, col) in enumerate([('All contributing authors', 'all', BLUE), ('First corresponding author', 'corresponding', LBLUE), ('Study site read by the LLM', 'study_site', ORANGE)]):
-    vals = [C[key].get(k, 0) for k in top]; ax.barh(y + (1 - i) * h, vals, height=h, color=col, label=name)
+    vals = [C[key].get(k, 0) for k in top]; ax.barh(y + (1 - i) * h, vals, height=h, color=col, hatch=['', '////', '....'][i], edgecolor='white', linewidth=0, label=name)
     for yy, v in zip(y + (1 - i) * h, vals): ax.text(v + 90, yy, f'{v:,}', va='center', fontsize=FC, color='#222222')
 ax.set_yticks(y); ax.set_yticklabels(top); ax.set_xlim(0, 10000); ax.set_xticks([0, 2000, 4000, 6000, 8000, 10000]); ax.set_xlabel('Records'); ax.set_ylim(-0.58, len(top) - 0.42)
 ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, p: f'{v:,.0f}')); ax.legend(loc='lower right', frameon=False, handlelength=1.4, borderaxespad=0.6, labelspacing=0.45); clean(ax); done(fig, 'Fig1a_countries')
@@ -44,7 +44,8 @@ fig, ax = new(3.8, 2.58); heat(ax, ssp.values, [f'{c}  ({n:,})' for c, n in D['t
 x = pd.ExcelFile(f'{BASE}/design_space.xlsx')
 a = pd.read_excel(x, 'a_scale_by_year_pct', index_col=0); scales = list(a.columns); scol = dict(zip(scales, ['#2B6A99', '#5FA2CE', '#F2A541', '#C8C8C8', '#8E8E8E', '#4C4C4C', '#EDEDED'])); bottom = np.zeros(len(a))
 fig, ax = new(3.7, 3.0)
-for s in scales: ax.bar(a.index, a[s], bottom=bottom, color=scol[s], width=0.78, label=s, edgecolor='white', linewidth=0.3); bottom += a[s].values
+HAT = dict(zip(scales, ['', '////', '\\\\\\\\', '', '....', 'xxxx', '----'])); EDG = dict(zip(scales, ['white'] * 6 + ['#777777']))
+for s in scales: ax.bar(a.index, a[s], bottom=bottom, color=scol[s], width=0.78, label=s, hatch=HAT[s], edgecolor=EDG[s], linewidth=0.3); bottom += a[s].values
 ax.set_ylim(0, 100); ax.set_ylabel('Share of studies (%)'); ax.set_xticks(a.index); ax.set_xticklabels(a.index, rotation=90); ax.set_xlim(a.index.min() - 0.7, a.index.max() + 0.7)
 ax.legend(loc='upper left', bbox_to_anchor=(-0.2, -0.3), ncol=2, frameon=False, handlelength=1.3, columnspacing=1.2, labelspacing=0.4); clean(ax); done(fig, 'Fig2a_scale_by_year')
 b = pd.read_excel(x, 'b_feedstock_by_scale_pct', index_col=0); cols_b = [c for c in b.columns if c != 'n_studies']
@@ -121,7 +122,7 @@ for yy, (_, k, n) in zip(y, rows): ax.text(100 * k / n + 0.3, yy, f'{100 * k / n
 ax.set_yticks(y); ax.set_yticklabels([r[0] for r in rows]); ax.set_xlim(90, 114); ax.set_xticks([90, 95, 100]); ax.set_xlabel('Agreement (%)', x=0.21); clean(ax); ax.spines['bottom'].set_bounds(90, 100); done(fig, 'Fig5a_screening_rerun')
 strata = [('All (200)', 169, 20, 11), ('High (165)', 152, 11, 2), ('Medium (30)', 16, 8, 6), ('Low (5)', 1, 1, 3)]; fig, ax = new(3.2, 1.9); y = np.arange(len(strata))[::-1]; left = np.zeros(len(strata))
 for j, (lab, col, tc) in enumerate([('Correct in every field', BLUE, 'white'), ('Minor error, usable', ORANGE, 'white'), ('Not relevant', '#F2BE9A', 'black')]):
-    v = np.array([100 * s[1 + j] / sum(s[1:]) for s in strata]); ax.barh(y, v, left=left, color=col, edgecolor='white', linewidth=0.4, height=0.6, label=lab)
+    v = np.array([100 * s[1 + j] / sum(s[1:]) for s in strata]); ax.barh(y, v, left=left, color=col, hatch=['', '////', '....'][j], edgecolor=['white', 'white', '#9A5B2E'][j], linewidth=0.4, height=0.6, label=lab)
     for yy, l, w_, s in zip(y, left, v, strata):
         if w_ >= 8: ax.text(l + w_ / 2, yy, str(s[1 + j]), ha='center', va='center', color=tc, fontsize=FC)
     left += v

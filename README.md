@@ -1,6 +1,6 @@
 # Biochar-in-Soil-LLM-Pipeline
 
-Data and code for the article "Large Language Model-Assisted Analysis of Research Trends and Metadata in Biochar Soil Amendment" (Venkatanathan, Cao, Wang, Wang, Tsang, Hwang, Ok; submitted to *Biochar*).
+Data and code for the article "Large Language Model-Assisted Analysis of Research Trends and Metadata in Biochar Soil Amendment" (Venkatanathan, Cao, Wang, Wang, Tsang, Hwang, Ok).
 
 ## Contents
 
@@ -40,7 +40,7 @@ python analysis/assemble_figures.py
 
 - `check_figure_data.py` recomputes every value plotted in Figs. 1 to 5 from the corpus and the validation files.
 - `make_tables.py` writes Tables 1 and 2 to `tables/`.
-- The figure scripts write to `figures/`. They use Times New Roman if it is installed. Set `FONT_DIR` to a folder with the font files if needed.
+- The figure scripts write to `figures/`. They use Arial if it is installed and Liberation Sans otherwise. Set `FONT_DIR` to a folder with the font files if needed.
 
 To rerun screening or extraction, set `OPENROUTER_API_KEY` in `pipeline/.env` and point `CORPUS_DB` to a DuckDB file with the titles and abstracts of the records.
 

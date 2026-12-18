@@ -3,10 +3,10 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager as _fm
 import glob as _g
 for _f in _g.glob(os.environ.get('FONT_DIR', '.') + '/*.ttf'): _fm.fontManager.addfont(_f)
-BF = 'Times New Roman' if any(f.name == 'Times New Roman' and str(f.weight) in ('bold', '700') for f in _fm.fontManager.ttflist) else 'Liberation Serif'
+BF = 'Arial' if any(f.name == 'Arial' for f in _fm.fontManager.ttflist) else 'Liberation Sans'
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); BASE = os.path.join(ROOT, 'data', 'figure_data'); OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'figures', 'assembled'); os.makedirs(OUT, exist_ok=True)
-FS,FT,FC,FL=13.5,12.75,12,18
-plt.rcParams.update({'font.family':'serif','font.serif':['Times New Roman','Liberation Serif'],'font.size':FT,'axes.labelsize':FS,'xtick.labelsize':FT,'ytick.labelsize':FT,'legend.fontsize':FT,'axes.linewidth':0.7,'xtick.major.width':0.7,'ytick.major.width':0.7,'xtick.major.size':3,'ytick.major.size':3,'pdf.fonttype':42})
+FS,FT,FC,FL=12,11.5,10.5,14
+plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Liberation Sans'],'font.size':FT,'axes.labelsize':FS,'xtick.labelsize':FT,'ytick.labelsize':FT,'legend.fontsize':FT,'axes.linewidth':0.7,'xtick.major.width':0.7,'ytick.major.width':0.7,'xtick.major.size':3,'ytick.major.size':3,'pdf.fonttype':42,'hatch.linewidth':0.6})
 D=json.load(open(f'{BASE}/outcomes_and_mechanisms.json')); C=json.load(open(f'{BASE}/country_counts.json'))
 BLUE,LBLUE,ORANGE='#1F4E79','#7FA7D0','#D55E00'
 MECHS=['Nutrient retention','Sorption and complexation','Nutrient supply','Microbial promotion','Liming and pH buffering','Aggregation and structure','Cation exchange','Water holding','Redox and electron transfer']
@@ -19,7 +19,7 @@ ROW=0.215
 axa=axi(1.55,0.45,4.1,12*ROW*2+1.75); axb=axi(8.0,0.45,3.45,12*ROW); axc=axi(8.0,0.45+12*ROW+1.75,3.45,12*ROW)
 top=C['top10']; y=np.arange(len(top))[::-1]; h=0.3
 for i,(name,key,col) in enumerate([('All contributing authors','all',BLUE),('First corresponding author','corresponding',LBLUE),('Study site read by the LLM','study_site',ORANGE)]):
-    vals=[C[key].get(k,0) for k in top]; axa.barh(y+(1-i)*h,vals,height=h,color=col,label=name)
+    vals=[C[key].get(k,0) for k in top]; axa.barh(y+(1-i)*h,vals,height=h,color=col,hatch=['', '////', '....'][i], edgecolor='white', linewidth=0, label=name)
     for yy,v in zip(y+(1-i)*h,vals): axa.text(v+90,yy,f'{v:,}',va='center',fontsize=FC,color='#222222')
 axa.set_yticks(y); axa.set_yticklabels(top); axa.set_xlim(0,9600); axa.set_xticks([0,2000,4000,6000,8000]); axa.set_xlabel('Records'); axa.set_ylim(-0.58,len(top)-0.42)
 axa.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v,p:f'{v:,.0f}')); axa.legend(loc='center right',bbox_to_anchor=(1.0,0.38),frameon=False,handlelength=1.4,labelspacing=0.5)
